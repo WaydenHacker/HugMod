@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "ru.hugmod.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "PlayerEntityModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
