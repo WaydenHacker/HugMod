@@ -18,7 +18,7 @@ import net.minecraft.util.Hand;
 import net.minecraft.util.Identifier;
 import net.minecraft.util.math.Box;
 import net.minecraft.util.math.Vec3d;
-import net.minecraft.world.PositionFlag;
+import net.minecraft.network.packet.s2c.play.PositionFlag;
 import ru.hugmod.net.HugStatePayload;
 
 import java.util.EnumSet;
