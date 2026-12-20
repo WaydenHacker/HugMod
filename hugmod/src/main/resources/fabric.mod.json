@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "hugmod",
+  "version": "${version}",
+  "name": "Hug Mod",
+  "description": "Анимированные обнимашки между игроками: поза, частицы, звуки, эффекты.",
+  "authors": ["HugPlugin"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ru.hugmod.HugMod"],
+    "client": ["ru.hugmod.client.HugModClient"]
+  },
+  "mixins": [
+    { "config": "hugmod.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
